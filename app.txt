@@ -1,26 +1,26 @@
 1
 S10 EXERCISES WEEK6
-1 git diffExercise
+1 git diff_Exercise
 Exercise:
 1. Create a new Git repository and initialize it.
 2. Create a file called app.txt, add some text, and commit it.
 3. Modify the file and check the differences before staging.
 4. Stage the changes and check the differences between the staging area and the last commit.
 5. Commit the changes.
-2 git logExercise
+2 git log_Exercise
 1. List the commit history with default git log.
 2. Show commit history in one line.
 3. Filter commits made by a specific author.
 4. Find commits containing the word "bug" in the message.
 5. Show commit history as a graph.
 6. Display commit history with file changes.
-3 git ls-filesExercise
+3 git ls-files_Exercise
 1. List all tracked files.
 2. Show only modified files.
 3. Show untracked files.
 4. Show ignored files.
 5. Show deleted files that were previously tracked.
-4 git revertExercise
+4 git revert_Exercise
 1. Make a commit that introduces a change.
 2. Revert that commit.
 3. Check the commit history to ensure the change is undone.
@@ -33,12 +33,12 @@ Exercise:
 2. Reset the last commit but keep changes in the working directory.
 3. Reset the last commit and discard changes.
 4. Reset to an earlier commit and remove all later commits permanently.
-6 git checkoutExercise
+6 git check_out_Exercise
 1. Create a new branch and switch to it.
 2. Make changes and commit them in the new branch.
 3. Switch back to the main branch.
 4. Discard uncommitted changes using checkout.
-7 git stashExercise
+7 git stash_Exercise
 Exercise:
 1. Modify a file but do not commit it.
 2. Stash the changes.
